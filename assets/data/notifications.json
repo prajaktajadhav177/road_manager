@@ -1,0 +1,10 @@
+[
+  {"id": "N001", "projectId": "P001", "title": "Milestone Reached", "message": "Highway NH-44 Widening crossed 78% completion.", "date": "2025-07-15", "isRead": false},
+  {"id": "N002", "projectId": "P003", "title": "Delay Alert", "message": "City Ring Road Extension is delayed by 60 days.", "date": "2025-07-14", "isRead": false},
+  {"id": "N003", "projectId": "P005", "title": "Project Completed", "message": "Village Road Upgrade - Sector 7 has been marked completed.", "date": "2025-07-10", "isRead": true},
+  {"id": "N004", "projectId": "P006", "title": "Delay Alert", "message": "Flyover Junction Improvement delayed due to utility relocation.", "date": "2025-07-08", "isRead": false},
+  {"id": "N005", "projectId": "P007", "title": "Progress Update", "message": "National Highway Bypass reached 85% completion.", "date": "2025-07-05", "isRead": true},
+  {"id": "N006", "projectId": "P008", "title": "Delay Alert", "message": "Coastal Road Project under review for environmental clearance.", "date": "2025-07-02", "isRead": true},
+  {"id": "N007", "projectId": "P009", "title": "Project Completed", "message": "District Road Resurfacing has been marked completed.", "date": "2025-06-28", "isRead": true},
+  {"id": "N008", "projectId": "P010", "title": "New Project Added", "message": "Smart Road Corridor has been added to the monitoring dashboard.", "date": "2025-06-20", "isRead": true}
+]

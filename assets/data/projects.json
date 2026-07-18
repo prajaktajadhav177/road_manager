@@ -1,0 +1,287 @@
+[
+  {
+    "id": "P001",
+    "name": "Highway NH-44 Widening",
+    "district": "Nashik",
+    "authority": "PWD Maharashtra",
+    "contractor": "L&T Construction",
+    "completionPercent": 78,
+    "status": "inProgress",
+    "startDate": "2024-03-01",
+    "endDate": "2025-06-30",
+    "budgetLakhs": 4500,
+    "lengthKm": 12.5,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Survey & Design", "progress": 1.0},
+      {"name": "Earthwork", "progress": 1.0},
+      {"name": "Sub-base Layer", "progress": 0.9},
+      {"name": "Bitumen Layer", "progress": 0.7},
+      {"name": "Finishing & Signage", "progress": 0.2}
+    ],
+    "materials": [
+      {"name": "Bitumen", "quantity": 250, "unit": "tons"},
+      {"name": "Cement", "quantity": 800, "unit": "tons"},
+      {"name": "Steel", "quantity": 150, "unit": "tons"},
+      {"name": "Aggregate", "quantity": 3000, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-03-01", "title": "Project Kicked Off", "description": "Site handed over to contractor."},
+      {"date": "2024-06-15", "title": "Earthwork Completed", "description": "Full stretch earthwork finished."},
+      {"date": "2025-01-20", "title": "Sub-base Layer Near Completion", "description": "90% of sub-base laid."},
+      {"date": "2025-05-10", "title": "Bitumen Work Started", "description": "First layer of bitumen applied."}
+    ]
+  },
+  {
+    "id": "P002",
+    "name": "Rural Road Connectivity Phase 2",
+    "district": "Pune",
+    "authority": "PMGSY",
+    "contractor": "Shrishti Infra",
+    "completionPercent": 100,
+    "status": "completed",
+    "startDate": "2023-11-01",
+    "endDate": "2024-10-15",
+    "budgetLakhs": 1200,
+    "lengthKm": 8.2,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Survey & Design", "progress": 1.0},
+      {"name": "Earthwork", "progress": 1.0},
+      {"name": "Sub-base Layer", "progress": 1.0},
+      {"name": "Bitumen Layer", "progress": 1.0},
+      {"name": "Finishing & Signage", "progress": 1.0}
+    ],
+    "materials": [
+      {"name": "Bitumen", "quantity": 140, "unit": "tons"},
+      {"name": "Cement", "quantity": 300, "unit": "tons"},
+      {"name": "Aggregate", "quantity": 1500, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2023-11-01", "title": "Project Started", "description": "Groundwork began."},
+      {"date": "2024-10-15", "title": "Project Completed", "description": "Handed over to district authority."}
+    ]
+  },
+  {
+    "id": "P003",
+    "name": "City Ring Road Extension",
+    "district": "Nagpur",
+    "authority": "NMC",
+    "contractor": "Afcons Infrastructure",
+    "completionPercent": 45,
+    "status": "delayed",
+    "startDate": "2024-01-10",
+    "endDate": "2024-12-31",
+    "budgetLakhs": 6800,
+    "lengthKm": 15.0,
+    "delayDays": 60,
+    "stages": [
+      {"name": "Survey & Design", "progress": 1.0},
+      {"name": "Earthwork", "progress": 0.6},
+      {"name": "Sub-base Layer", "progress": 0.3},
+      {"name": "Bitumen Layer", "progress": 0.0},
+      {"name": "Finishing & Signage", "progress": 0.0}
+    ],
+    "materials": [
+      {"name": "Cement", "quantity": 900, "unit": "tons"},
+      {"name": "Steel", "quantity": 400, "unit": "tons"},
+      {"name": "Aggregate", "quantity": 2200, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-01-10", "title": "Project Started", "description": "Land acquisition finalized."},
+      {"date": "2024-08-01", "title": "Delay Reported", "description": "Monsoon halted earthwork for 6 weeks."}
+    ]
+  },
+  {
+    "id": "P004",
+    "name": "Bridge over Godavari",
+    "district": "Nashik",
+    "authority": "PWD Maharashtra",
+    "contractor": "Gammon India",
+    "completionPercent": 60,
+    "status": "inProgress",
+    "startDate": "2024-05-01",
+    "endDate": "2025-09-30",
+    "budgetLakhs": 3200,
+    "lengthKm": 1.8,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Foundation", "progress": 1.0},
+      {"name": "Piers", "progress": 0.8},
+      {"name": "Deck Slab", "progress": 0.3},
+      {"name": "Finishing", "progress": 0.0}
+    ],
+    "materials": [
+      {"name": "Cement", "quantity": 1200, "unit": "tons"},
+      {"name": "Steel", "quantity": 600, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-05-01", "title": "Foundation Work Started", "description": "Piling work began."},
+      {"date": "2025-02-12", "title": "Piers Nearing Completion", "description": "8 of 10 piers completed."}
+    ]
+  },
+  {
+    "id": "P005",
+    "name": "Village Road Upgrade - Sector 7",
+    "district": "Aurangabad",
+    "authority": "PMGSY",
+    "contractor": "Ashoka Buildcon",
+    "completionPercent": 100,
+    "status": "completed",
+    "startDate": "2024-02-01",
+    "endDate": "2024-11-20",
+    "budgetLakhs": 950,
+    "lengthKm": 6.0,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Survey & Design", "progress": 1.0},
+      {"name": "Earthwork", "progress": 1.0},
+      {"name": "Bitumen Layer", "progress": 1.0},
+      {"name": "Finishing", "progress": 1.0}
+    ],
+    "materials": [
+      {"name": "Bitumen", "quantity": 90, "unit": "tons"},
+      {"name": "Aggregate", "quantity": 1100, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-02-01", "title": "Project Started", "description": "Work commenced."},
+      {"date": "2024-11-20", "title": "Project Completed", "description": "Road opened to public."}
+    ]
+  },
+  {
+    "id": "P006",
+    "name": "Flyover Junction Improvement",
+    "district": "Pune",
+    "authority": "PMC",
+    "contractor": "L&T Construction",
+    "completionPercent": 30,
+    "status": "delayed",
+    "startDate": "2024-04-15",
+    "endDate": "2025-02-28",
+    "budgetLakhs": 5200,
+    "lengthKm": 2.4,
+    "delayDays": 45,
+    "stages": [
+      {"name": "Foundation", "progress": 0.9},
+      {"name": "Piers", "progress": 0.4},
+      {"name": "Deck Slab", "progress": 0.0},
+      {"name": "Finishing", "progress": 0.0}
+    ],
+    "materials": [
+      {"name": "Cement", "quantity": 700, "unit": "tons"},
+      {"name": "Steel", "quantity": 320, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-04-15", "title": "Project Started", "description": "Traffic diversion set up."},
+      {"date": "2024-12-05", "title": "Delay Reported", "description": "Utility relocation pending."}
+    ]
+  },
+  {
+    "id": "P007",
+    "name": "National Highway Bypass",
+    "district": "Nagpur",
+    "authority": "NHAI",
+    "contractor": "Dilip Buildcon",
+    "completionPercent": 85,
+    "status": "inProgress",
+    "startDate": "2023-09-01",
+    "endDate": "2025-03-31",
+    "budgetLakhs": 7600,
+    "lengthKm": 22.0,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Earthwork", "progress": 1.0},
+      {"name": "Sub-base Layer", "progress": 1.0},
+      {"name": "Bitumen Layer", "progress": 0.8},
+      {"name": "Finishing & Signage", "progress": 0.4}
+    ],
+    "materials": [
+      {"name": "Bitumen", "quantity": 400, "unit": "tons"},
+      {"name": "Aggregate", "quantity": 5200, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2023-09-01", "title": "Project Started", "description": "Construction commenced."},
+      {"date": "2025-04-01", "title": "Bitumen Work Progressing", "description": "80% bitumen layer complete."}
+    ]
+  },
+  {
+    "id": "P008",
+    "name": "Coastal Road Project",
+    "district": "Mumbai",
+    "authority": "MCGM",
+    "contractor": "Afcons Infrastructure",
+    "completionPercent": 55,
+    "status": "delayed",
+    "startDate": "2022-10-01",
+    "endDate": "2024-12-31",
+    "budgetLakhs": 128000,
+    "lengthKm": 10.6,
+    "delayDays": 90,
+    "stages": [
+      {"name": "Reclamation", "progress": 1.0},
+      {"name": "Tunnel Work", "progress": 0.6},
+      {"name": "Road Surface", "progress": 0.2},
+      {"name": "Landscaping", "progress": 0.0}
+    ],
+    "materials": [
+      {"name": "Cement", "quantity": 5000, "unit": "tons"},
+      {"name": "Steel", "quantity": 2100, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2022-10-01", "title": "Project Started", "description": "Reclamation work began."},
+      {"date": "2025-01-15", "title": "Delay Reported", "description": "Environmental clearance review."}
+    ]
+  },
+  {
+    "id": "P009",
+    "name": "District Road Resurfacing",
+    "district": "Aurangabad",
+    "authority": "PWD Maharashtra",
+    "contractor": "Ashoka Buildcon",
+    "completionPercent": 100,
+    "status": "completed",
+    "startDate": "2024-06-01",
+    "endDate": "2024-12-10",
+    "budgetLakhs": 780,
+    "lengthKm": 5.4,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Surface Milling", "progress": 1.0},
+      {"name": "Bitumen Layer", "progress": 1.0},
+      {"name": "Finishing", "progress": 1.0}
+    ],
+    "materials": [
+      {"name": "Bitumen", "quantity": 60, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2024-06-01", "title": "Project Started", "description": "Resurfacing began."},
+      {"date": "2024-12-10", "title": "Project Completed", "description": "Road resurfaced and reopened."}
+    ]
+  },
+  {
+    "id": "P010",
+    "name": "Smart Road Corridor",
+    "district": "Mumbai",
+    "authority": "MCGM",
+    "contractor": "Shrishti Infra",
+    "completionPercent": 20,
+    "status": "inProgress",
+    "startDate": "2025-01-05",
+    "endDate": "2026-04-30",
+    "budgetLakhs": 3900,
+    "lengthKm": 4.1,
+    "delayDays": 0,
+    "stages": [
+      {"name": "Survey & Design", "progress": 1.0},
+      {"name": "Earthwork", "progress": 0.3},
+      {"name": "Utility Ducting", "progress": 0.1},
+      {"name": "Bitumen Layer", "progress": 0.0}
+    ],
+    "materials": [
+      {"name": "Aggregate", "quantity": 800, "unit": "tons"}
+    ],
+    "timeline": [
+      {"date": "2025-01-05", "title": "Project Started", "description": "Smart sensors installation planned alongside road work."}
+    ]
+  }
+]
